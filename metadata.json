@@ -1,0 +1,6 @@
+{
+  "name": "TELEFON MAGAZINI",
+  "description": "Faqat yangi va ochilmagan iPhone modellari do'koni — xotira, rang va 100% batareyka kafolati bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
